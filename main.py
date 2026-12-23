@@ -9,6 +9,7 @@ LINE = (
 )
 
 
+# Gate: one line, 1-160 chars, no BOM, no edge whitespace.
 def main() -> None:
     line = LINE
     assert "\n" not in line and "\r" not in line, "must be one line"
